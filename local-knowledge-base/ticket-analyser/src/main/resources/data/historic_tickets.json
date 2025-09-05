@@ -1,0 +1,33 @@
+[
+  {
+    "id": "FP-101",
+    "title": "NullPointerException in PDF parser",
+    "description": "NPE occurs when processing scanned PDFs with empty metadata.",
+    "component": "pdf-service",
+    "tags": ["parser", "pdf", "metadata"],
+    "status": "Resolved",
+    "rootCause": "PDFs missing XMP metadata; code didn't null-check metadata block",
+    "resolution": "Added null-checks and fallback defaults"
+  },
+  {
+    "id": "FP-126",
+    "title": "High CPU on report-analyser when uploading large PDFs",
+    "description": "CPU spikes to 300% for >50MB PDFs.",
+    "component": "report-analyser",
+    "tags": ["performance", "pdf", "upload"],
+    "status": "Resolved",
+    "rootCause": "Image extraction running with max quality setting",
+    "resolution": "Reduce quality for images >10MB, add backpressure"
+  },
+  {
+    "id": "FP-137",
+    "title": "Incorrect page count in medical reports",
+    "description": "Page count off by one for OCR-based PDFs.",
+    "component": "ocr-module",
+    "tags": ["ocr", "pagecount"],
+    "status": "Resolved",
+    "rootCause": "Trailing blank page included after OCR pipeline",
+    "resolution": "Trim trailing whitespace-only pages"
+  }
+]
+

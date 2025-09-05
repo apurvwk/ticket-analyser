@@ -1,0 +1,17 @@
+com/akproj/ticket/ai/OllamaClient$EmbeddingResponse.class
+com/akproj/ticket/ai/OllamaClient$Message.class
+com/akproj/ticket/ai/OllamaClient$ChatResponse.class
+com/akproj/ticket/model/Ticket.class
+com/akproj/ticket/web/TicketController.class
+com/akproj/ticket/data/TicketRepository$1.class
+com/akproj/ticket/ai/OllamaClient.class
+com/akproj/ticket/ai/EmbeddingService.class
+com/akproj/ticket/TicketAnalyserApplication.class
+com/akproj/ticket/model/AnalysisRequest.class
+com/akproj/ticket/vector/InMemoryVectorStore.class
+com/akproj/ticket/vector/VectorRecord.class
+com/akproj/ticket/ai/RagService.class
+com/akproj/ticket/model/AnalysisResponse.class
+com/akproj/ticket/data/TicketRepository.class
+com/akproj/ticket/ai/RagIndexer.class
+com/akproj/ticket/vector/InMemoryVectorStore$ScoredRecord.class

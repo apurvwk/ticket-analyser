@@ -1,0 +1,12 @@
+/Users/apurv/workspace/projects/FileProcessor/local-knowledge-base/ticket-analyser/src/main/java/com/akproj/ticket/ai/RagIndexer.java
+/Users/apurv/workspace/projects/FileProcessor/local-knowledge-base/ticket-analyser/src/main/java/com/akproj/ticket/TicketAnalyserApplication.java
+/Users/apurv/workspace/projects/FileProcessor/local-knowledge-base/ticket-analyser/src/main/java/com/akproj/ticket/ai/RagService.java
+/Users/apurv/workspace/projects/FileProcessor/local-knowledge-base/ticket-analyser/src/main/java/com/akproj/ticket/data/TicketRepository.java
+/Users/apurv/workspace/projects/FileProcessor/local-knowledge-base/ticket-analyser/src/main/java/com/akproj/ticket/model/Ticket.java
+/Users/apurv/workspace/projects/FileProcessor/local-knowledge-base/ticket-analyser/src/main/java/com/akproj/ticket/model/AnalysisRequest.java
+/Users/apurv/workspace/projects/FileProcessor/local-knowledge-base/ticket-analyser/src/main/java/com/akproj/ticket/vector/VectorRecord.java
+/Users/apurv/workspace/projects/FileProcessor/local-knowledge-base/ticket-analyser/src/main/java/com/akproj/ticket/web/TicketController.java
+/Users/apurv/workspace/projects/FileProcessor/local-knowledge-base/ticket-analyser/src/main/java/com/akproj/ticket/ai/EmbeddingService.java
+/Users/apurv/workspace/projects/FileProcessor/local-knowledge-base/ticket-analyser/src/main/java/com/akproj/ticket/model/AnalysisResponse.java
+/Users/apurv/workspace/projects/FileProcessor/local-knowledge-base/ticket-analyser/src/main/java/com/akproj/ticket/ai/OllamaClient.java
+/Users/apurv/workspace/projects/FileProcessor/local-knowledge-base/ticket-analyser/src/main/java/com/akproj/ticket/vector/InMemoryVectorStore.java

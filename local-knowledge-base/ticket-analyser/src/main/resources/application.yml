@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+ollama:
+  base-url: http://localhost:11434
+  chat:
+    model: mistral:7b-instruct-q4_K_M
+    temperature: 0.2
+  embedding:
+    model: nomic-embed-text
+
